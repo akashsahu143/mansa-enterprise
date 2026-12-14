@@ -1,0 +1,6 @@
+{
+  "name": "DriveRun — Google Drive Code Runner",
+  "description": "Read source code folders directly from Google Drive and run HTML, CSS, JavaScript, TypeScript, and React projects live in the browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

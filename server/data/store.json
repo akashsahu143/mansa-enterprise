@@ -1,0 +1,18 @@
+{
+  "adminCredential": null,
+  "enquiries": [],
+  "customSectors": [],
+  "deletedSectors": [],
+  "sectorOverrides": {},
+  "customSubcategories": [],
+  "deletedSubcategories": [],
+  "subcategoryOverrides": {},
+  "customProducts": [],
+  "deletedProducts": [],
+  "productOverrides": {},
+  "banner": {
+    "headline": "INTEGRATED MANUFACTURING & SUPPLY SOLUTIONS",
+    "supportingText": "Delivering Quality Products, Reliable Supply and Complete Project Solutions Since 1987.",
+    "announcement": "ISO 9001:2015 Certified · GeM Registered Supplier (Brand: TEXON) · Serving Institutions Since 1987"
+  }
+}

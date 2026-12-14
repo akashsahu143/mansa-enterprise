@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mansa Enterprises – Integrated Manufacturing & Supply Solutions Since 1987</title>
+    <meta
+      name="description"
+      content="Mansa Enterprises, Ranchi (Est. 1987) — ISO 9001:2015 certified manufacturer and institutional supplier of TEXON furniture, medical equipment, agriculture, hospitality, IT, solar, and uniform solutions."
+    />
+    <meta
+      name="keywords"
+      content="Mansa Enterprises Ranchi, Furniture Manufacturer Ranchi, School Furniture Supplier, Office Furniture Supplier, Hospital Furniture Supplier, Medical Equipment Supplier, Surgical Equipment Supplier, Hotel Hospitality Supplies, Agricultural Equipment Supplier, Institutional Furniture Supplier, Government Supply Company, Industrial Products Supplier, TEXON Furniture"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mansa Enterprises" />
+    <meta property="og:title" content="Mansa Enterprises – Integrated Manufacturing & Supply Solutions Since 1987" />
+    <meta
+      property="og:description"
+      content="Delivering quality manufacturing, TEXON furniture, medical & surgical equipment, and turnkey institutional supply solutions across India since 1987."
+    />
+    <meta property="og:image" content="/logo/mansa-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mansa Enterprises – Integrated Manufacturing & Supply Solutions" />
+    <meta
+      name="twitter:description"
+      content="ISO 9001:2015 certified manufacturing, import, and government institutional procurement partner in Ranchi, Jharkhand since 1987."
+    />
+    <link rel="icon" type="image/png" href="/favicon/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Mansa Enterprises",
+        "alternateName": "TEXON by Mansa Enterprises",
+        "foundingDate": "1987",
+        "founder": {
+          "@type": "Person",
+          "name": "Shiv Kataruka"
+        },
+        "description": "ISO 9001:2015 certified manufacturing, production, import, supply and institutional procurement company based in Ranchi, Jharkhand, India.",
+        "telephone": "+91-92962-40972",
+        "email": "sales.teammansa@gmail.com",
+        "logo": "/logo/mansa-logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "HN42, Peace Road, Lalpur",
+          "addressLocality": "Ranchi",
+          "addressRegion": "Jharkhand",
+          "postalCode": "834001",
+          "addressCountry": "IN"
+        },
+        "department": [
+          {
+            "@type": "Organization",
+            "name": "Branch Office",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "1st Floor, Anandmani Complex, 2nd Street, Church Road",
+              "addressLocality": "Ranchi",
+              "addressRegion": "Jharkhand",
+              "postalCode": "834001",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "Organization",
+            "name": "Manufacturing Unit",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "943, Industrial Area, Near Nirmaya Hospital, Kokar",
+              "addressLocality": "Ranchi",
+              "addressRegion": "Jharkhand",
+              "addressCountry": "IN"
+            }
+          }
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('mansa-appearance-theme') || 'system';
+          var isDark =
+            pref === 'dark' ||
+            (pref !== 'light' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.colorScheme = 'light';
+          }
+          document.documentElement.dataset.themePreference = pref;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FFFFFF] text-[#202938] antialiased selection:bg-[#092D62] selection:text-white">
+    <form name="mansa-enquiry" data-netlify="true" netlify-honeypot="website" hidden>
+      <input type="text" name="type" />
+      <input type="text" name="fullName" />
+      <input type="text" name="organization" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="sector" />
+      <input type="text" name="productCategory" />
+      <input type="text" name="productName" />
+      <input type="text" name="quantity" />
+      <textarea name="message"></textarea>
+      <input type="text" name="website" />
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #092D62;
+  --color-navy-dark: #061F45;
+  --color-corporate: #164E91;
+  --color-corporate-light: #EBF2FA;
+  --color-green-brand: #168B58;
+  --color-green-light: #E8F6EF;
+  --color-surface: #F4F6F9;
+  --color-ink: #202938;
+  --color-muted: #526074;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   Appearance: Dark Mode (scoped strictly under html.dark; Light Mode untouched)
+   ========================================================================== */
+html.dark {
+  color-scheme: dark;
+  background-color: #0b1120;
+  color: #e2e8f0;
+}
+
+html.dark body {
+  background-color: #0b1120;
+  color: #e2e8f0;
+}
+
+/* Brand Logo legibility on dark header */
+html.dark header a[aria-label="Mansa Enterprises Home"] img {
+  background-color: #ffffff;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+/* Primary & Secondary Surfaces */
+html.dark header {
+  background-color: rgba(15, 23, 42, 0.96);
+  border-color: #1e293b;
+}
+
+html.dark .bg-white,
+html.dark .bg-\[\#FFFFFF\],
+html.dark .bg-white\/98,
+html.dark .bg-white\/95,
+html.dark .bg-white\/90 {
+  background-color: #111827;
+}
+
+html.dark .bg-\[\#F4F6F9\],
+html.dark .bg-\[\#F8FAFC\],
+html.dark .bg-slate-50,
+html.dark .bg-slate-100 {
+  background-color: #0f172a;
+}
+
+html.dark .bg-\[\#EBF2FA\] {
+  background-color: rgba(30, 58, 138, 0.35);
+}
+
+html.dark .bg-\[\#E8F6EF\],
+html.dark .bg-emerald-50 {
+  background-color: rgba(6, 95, 70, 0.28);
+}
+
+html.dark .bg-amber-50 {
+  background-color: rgba(120, 53, 15, 0.28);
+}
+
+html.dark .bg-red-50 {
+  background-color: rgba(127, 29, 29, 0.28);
+}
+
+html.dark .bg-blue-50 {
+  background-color: rgba(30, 64, 175, 0.28);
+}
+
+/* Keep product, sector & certificate image display frames clean and bright so photographs stay crisp */
+html.dark .aspect-\[4\/3\],
+html.dark .aspect-\[16\/10\],
+html.dark .aspect-square,
+html.dark #sectors-mega-menu .w-16.h-12 {
+  background-color: #f8fafc;
+}
+
+/* Keep image modal dark-safe preview panels readable */
+html.dark [role="dialog"] .bg-\[\#F8FAFC\],
+html.dark [role="dialog"] .bg-\[\#F4F6F9\] {
+  background-color: #0f172a;
+}
+
+html.dark [role="dialog"] .aspect-\[4\/3\],
+html.dark [role="dialog"] .aspect-square {
+  background-color: #f8fafc;
+}
+
+/* Typography & Accent Contrast */
+html.dark .text-\[\#202938\],
+html.dark .text-slate-900,
+html.dark .text-slate-800,
+html.dark .text-slate-700 {
+  color: #e2e8f0;
+}
+
+html.dark .text-\[\#092D62\] {
+  color: #93c5fd;
+}
+
+html.dark .text-\[\#164E91\] {
+  color: #60a5fa;
+}
+
+html.dark .text-\[\#526074\],
+html.dark .text-slate-600,
+html.dark .text-slate-500 {
+  color: #94a3b8;
+}
+
+html.dark .text-emerald-800,
+html.dark .text-emerald-900,
+html.dark .text-emerald-700 {
+  color: #6ee7b7;
+}
+
+html.dark .text-amber-800,
+html.dark .text-amber-900,
+html.dark .text-amber-700 {
+  color: #fcd34d;
+}
+
+html.dark .text-red-700,
+html.dark .text-red-800,
+html.dark .text-red-600 {
+  color: #fca5a5;
+}
+
+/* Preserve bright text on intentionally dark navy & green buttons/banners */
+html.dark .bg-\[\#092D62\] {
+  background-color: #164E91;
+}
+
+html.dark .bg-\[\#061F45\] {
+  background-color: #0b1d3a;
+}
+
+html.dark .bg-\[\#092D62\] .text-white,
+html.dark .bg-\[\#061F45\] .text-white,
+html.dark .bg-\[\#164E91\] .text-white,
+html.dark .bg-\[\#168B58\] .text-white,
+html.dark .text-white {
+  color: #ffffff;
+}
+
+html.dark .bg-\[\#092D62\] .text-slate-200,
+html.dark .bg-\[\#061F45\] .text-slate-200 {
+  color: #e2e8f0;
+}
+
+html.dark .bg-\[\#092D62\] .text-slate-300,
+html.dark .bg-\[\#061F45\] .text-slate-300 {
+  color: #cbd5e1;
+}
+
+/* Borders & Dividers */
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-300 {
+  border-color: #263449;
+}
+
+html.dark .border-\[\#092D62\] {
+  border-color: #60a5fa;
+}
+
+html.dark .border-emerald-200 {
+  border-color: #065f46;
+}
+
+html.dark .border-amber-200 {
+  border-color: #92400e;
+}
+
+html.dark .border-red-200 {
+  border-color: #991b1b;
+}
+
+html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b;
+}
+
+/* Hover States */
+html.dark .hover\:bg-\[\#F4F6F9\]:hover,
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-100:hover,
+html.dark .hover\:bg-white\/70:hover {
+  background-color: #1e293b;
+}
+
+html.dark .hover\:bg-\[\#164E91\]:hover {
+  background-color: #1d63b8;
+}
+
+html.dark .hover\:text-\[\#092D62\]:hover,
+html.dark .hover\:text-\[\#164E91\]:hover {
+  color: #bfdbfe;
+}
+
+/* Form Controls */
+html.dark input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+html.dark textarea,
+html.dark select {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748b;
+}
+
+/* Ensure subtle shadows stay visible in dark mode */
+html.dark .shadow-sm,
+html.dark .shadow-md,
+html.dark .shadow-lg,
+html.dark .shadow-xl,
+html.dark .shadow-2xl {
+  --tw-shadow-color: rgba(0, 0, 0, 0.55);
+}
